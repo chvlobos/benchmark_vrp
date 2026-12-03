@@ -49,7 +49,7 @@ automatically inside the project folder).
 ## Install
 
 ```bash
-cd vrp_test_stgo
+cd benchmark_vrp
 python3.11 -m venv .venv
 source .venv/bin/activate
 python --version            # Python 3.11.x — inside the venv, `python` is now 3.11
